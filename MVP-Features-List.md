@@ -7,19 +7,11 @@
 - Users can't use certain features without logging in.
 
 
-## 2. Create Artist Page
-
-- Users can create artist page.
-- Users can add artist's photo to the artist's page.
-- Users can add links to the artist's page.
-
-
-## 3. Add Song with Lyrics
-
-- Users can add a new song by any existing artist.
-- Users can add lyrics to the song.
-
-
-## 4. Add Lyric Translation
+## 2. Add Lyric Translation
 
 - Users can add the translated lyrics to any existing song.
+
+## 3. Search
+
+- Users can search for a song by name or artist.
+- Users can click
