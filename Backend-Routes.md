@@ -4,6 +4,10 @@
 ## Songs
   * ```GET /api/answers/:id```
 
+## Translations
+  * ```GET /api/translations```
+  * ```POST /api/translations```
+
 ## Log-in
   * ```GET /api/login```
   * ```POST /api/login```
