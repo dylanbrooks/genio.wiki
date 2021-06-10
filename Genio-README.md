@@ -1,5 +1,3 @@
-# Genio
-
 ### Genio is a Genius clone that offers user-submitted translations as annotations.
 
 
