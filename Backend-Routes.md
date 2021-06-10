@@ -1,13 +1,7 @@
 ## Artists
-  * ```POST /api/artist/:id```
   * ```GET /api/artist/:id```
-  * ```DELETE /api/artist/:id```
-  * ```PATCH /api/artist/:id```
 
 ## Songs
-  * ```POST /api/answers/:id```
-  * ```DELETE /api/answers/:id```
-  * ```PATCH /api/answers/:id```
   * ```GET /api/answers/:id```
 
 ## Log-in
