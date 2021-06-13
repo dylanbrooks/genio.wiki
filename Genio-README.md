@@ -7,6 +7,8 @@ Once submitted, any user can view the translation.
 
 This is done by saving a start and stop index of the highlight text and storing those values along with the translation in the database.
 
+![Code Snippit](https://i.imgur.com/EddwdJZ.png)
+
 
 
 * [Routes](https://github.com/dylanbrooks/genio/wiki/Backend-Routes)
